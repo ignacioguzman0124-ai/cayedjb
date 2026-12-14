@@ -6,4 +6,4 @@ workflow programado (GitHub lo deshabilita tras >60 días sin actividad).
 
 | Último backup (UTC) | Tamaño JSON | Commit en rama `backups` |
 |---|---|---|
-| 2026-12-07 | 118 KB (120123 bytes) | `343c85b` |
+| 2026-12-14 | 118 KB (120123 bytes) | `2db5886` |
